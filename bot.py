@@ -390,5 +390,6 @@ async def clear_queue(ctx):
 
 # Run the bot
 if __name__ == "__main__":
-    TOKEN = 'MTA3NjExODQxNTY3NDIwMDEyNA.G3WziB.zHEIpjHX0VF9jInRaqfF_g8ZJ46bzAtIcidrhU'
+    TOKEN = 'YOUR_BOT_TOKEN'
+
     bot.run(TOKEN)
